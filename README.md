@@ -58,7 +58,7 @@ Xiaomi Unlock Tool solves this by combining:
 | **India** | `IN` | Supported | Indian devices |
 | **Indonesia** | `ID` | Supported | Indonesian devices |
 | **Turkey / Taiwan** | `TR` / `TW` | Supported | Turkish & Taiwanese regional firmware |
-| **China** | `CN` | Not Supported | Requires Mainland China Mi Community Lv.5 status |
+| **China** | `CN` | Not Supported | China ROMs no longer unlockable officially anymore |
 
 > [!IMPORTANT]
 > **Account Prerequisites:**
@@ -71,11 +71,16 @@ Xiaomi Unlock Tool solves this by combining:
 ### Installation & Quick Start
 
 #### Option A: Windows (Pre-compiled Portable EXE)
-1. Download the latest `Xiaomi Unlock Tool 8.1.zip` from [Releases](https://github.com/AsInsideOut/miunlocktool/releases/latest) or our official website [miunlock.su](https://miunlock.su).
+1. Download the latest `Xiaomi Unlock Tool 8.2.zip` from [Releases](https://github.com/AsInsideOut/miunlocktool/releases/latest) or our official website [miunlock.su](https://miunlock.su).
 2. Extract the ZIP archive to any folder.
-3. Launch `Xiaomi Unlock Tool 8.1.exe`. No installation or Python setup needed.
+3. Launch `Xiaomi Unlock Tool 8.2.exe`. No installation or Python setup needed.
 
-#### Option B: Linux / macOS / Run from Python Source
+#### Option B: Android APK
+1. Download `miunlock.apk` from [Releases](https://github.com/AsInsideOut/miunlocktool/releases/latest).
+2. Once the APK has been downloaded, tap the downloaded APK to install the app.
+3. Open the app and follow the instructions. No Python needed.
+
+#### Option C: Linux / macOS / Run from Python Source
 1. Ensure Python **3.10 or newer** is installed:
    ```bash
    python --version
@@ -91,7 +96,7 @@ Xiaomi Unlock Tool solves this by combining:
    ```
 4. Run the GUI application:
    ```bash
-   python sourcecode/pc/8.1.py
+   python sourcecode/pc/8.2.py
    ```
    Or run the lightweight Terminal CLI version:
    ```bash
@@ -218,9 +223,9 @@ Xiaomi Unlock Tool решает эту проблему благодаря:
 ### Установка и запуск
 
 #### Вариант 1: Windows (Готовый EXE-файл)
-1. Скачайте архив `Xiaomi Unlock Tool 8.1.zip` со страницы [Релизов](https://github.com/AsInsideOut/miunlocktool/releases/latest) или с официального сайта [miunlock.su](https://miunlock.su).
+1. Скачайте архив `Xiaomi Unlock Tool 8.2.zip` со страницы [Релизов](https://github.com/AsInsideOut/miunlocktool/releases/latest) или с официального сайта [miunlock.su](https://miunlock.su).
 2. Распакуйте ZIP в отдельную папку.
-3. Запустите `Xiaomi Unlock Tool 8.1.exe`. Никаких дополнительных настроек Python не требуется.
+3. Запустите `Xiaomi Unlock Tool 8.2.exe`. Никаких дополнительных настроек Python не требуется.
 
 #### Вариант 2: Linux / macOS / Запуск из исходников Python
 1. Убедитесь, что установлен Python **3.10 или новее**:
@@ -238,7 +243,7 @@ Xiaomi Unlock Tool решает эту проблему благодаря:
    ```
 4. Запустите графическую утилиту:
    ```bash
-   python sourcecode/pc/8.1.py
+   python sourcecode/pc/8.2.py
    ```
    Либо консольный вариант:
    ```bash
